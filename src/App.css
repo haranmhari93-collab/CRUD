@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+}
+
+.crud-page {
+  min-height: 100vh;
+  padding: 48px 20px;
+  background:
+    radial-gradient(
+      circle at 12% 12%,
+      rgba(129, 140, 248, 0.16),
+      transparent 30%
+    ),
+    linear-gradient(135deg, #f8fafc 0%, #f1f5ff 100%);
+  color: #1e293b;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.container {
+  width: min(100%, 820px);
+  margin: 0 auto;
+  padding: 36px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 22px;
+  box-shadow: 0 20px 55px rgba(51, 65, 85, 0.1);
+}
+
+.crud-header {
+  margin-bottom: 28px;
+}
+
+.crud-eyebrow {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: #6366f1;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.crud-header h1 {
+  margin: 0;
+  color: #1e293b;
+  font-size: clamp(30px, 6vw, 38px);
+  letter-spacing: -1.2px;
+}
+
+.crud-header p {
+  margin: 9px 0 0;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.student-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  max-width: 540px;
+  margin: 0 auto 32px;
+  padding: 24px;
+  background: #f8fafc;
+  border: 1px solid #e8edf5;
+  border-radius: 16px;
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.student-form input {
+  width: 100%;
+  min-height: 50px;
+  padding: 0 15px;
+  color: #1e293b;
+  background: #f8fafc;
+  border: 1px solid #dbe2ef;
+  border-radius: 11px;
+  font: inherit;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.student-form input::placeholder {
+  color: #94a3b8;
+}
+
+.student-form input:focus {
+  background: #ffffff;
+  border-color: #818cf8;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(129, 140, 248, 0.14);
+}
+
+.primary-button,
+.student-actions button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.primary-button {
+  width: 100%;
+  min-height: 48px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #6366f1, #7c6de2);
+  white-space: nowrap;
+  box-shadow: 0 7px 16px rgba(99, 102, 241, 0.2);
+}
+
+.primary-button:hover {
+  background: linear-gradient(135deg, #4f46e5, #6d5bd0);
+  transform: translateY(-1px);
+}
+
+.student-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.student-list-heading h2 {
+  margin: 0;
+  color: #334155;
+  font-size: 18px;
+}
+
+.student-count {
+  padding: 6px 10px;
+  color: #5b5fc7;
+  background: #eef2ff;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.empty-state {
+  margin: 0;
+  padding: 22px 16px;
+  color: #78869a;
+  background: #f8fafc;
+  border: 1px dashed #d8deea;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.student-list {
+  display: grid;
+  gap: 10px;
+}
+
+.student {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 13px;
+  box-shadow: 0 4px 12px rgba(51, 65, 85, 0.04);
+}
+
+.student-details {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.student-details p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  color: #334155;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.student-details p span {
+  min-width: 90px;
+  color: #8491a5;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.student-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.edit-button {
+  color: #4f46e5;
+  background: #eef2ff;
+}
+
+.edit-button:hover {
+  color: #ffffff;
+  background: #6366f1;
+}
+
+.delete-button {
+  color: #dc4c64;
+  background: #fff1f2;
+}
+
+.delete-button:hover {
+  color: #ffffff;
+  background: #e11d48;
+}
+
+.crud-page button:focus-visible {
+  outline: 3px solid rgba(99, 102, 241, 0.24);
+  outline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  .crud-page {
+    padding: 24px 14px;
+  }
+
+  .container {
+    padding: 26px 20px;
+    border-radius: 18px;
+  }
+
+  .student-form {
+    padding: 18px;
+  }
+
+  .student {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .student-actions {
+    align-self: flex-end;
+  }
+}
